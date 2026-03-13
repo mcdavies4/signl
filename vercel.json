@@ -1,0 +1,9 @@
+{
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "env": {
+    "POLYGON_API_KEY": "@polygon_api_key",
+    "ANTHROPIC_API_KEY": "@anthropic_api_key"
+  }
+}
